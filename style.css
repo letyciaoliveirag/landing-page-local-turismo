@@ -6,7 +6,118 @@
 }
 
 body {
+  background-color: #f5f4f0;
+  padding: 80px 88px;
+  color: #333333;
+}
+
+.content {
   display: flex;
-  justify-content: center;
   flex-direction: column;
+  gap: 48px;
+}
+
+header .headline {
+  padding-top: 64px;
+}
+
+.headline {
+  font-size: 16px;
+  font-weight: 700;
+  color: #e1624f;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 700;
+  color: #1b1b1b;
+}
+
+h1 {
+  margin-bottom: 40px;
+  margin-top: 0;
+  font-size: 36px;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.image-section {
+  width: 100%;
+  border-radius: 28px;
+  margin-bottom: 24px;
+}
+
+.text {
+  text-align: center;
+  font-style: italic;
+  font-size: 16px;
+  border-bottom: 1px solid #d9d9d9;
+  padding-bottom: 44px;
+}
+
+.destaque-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.destaque-texto {
+  color: #0c51a7;
+  font-weight: 700;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+section p {
+  margin-bottom: 16px;
+}
+
+ul {
+  font-weight: 700;
+  padding-left: 0;
+  list-style-position: inside;
+  list-style-type: "• ";
+}
+
+.casais-roxo {
+  color: #591b98;
+}
+
+.familias-rosa {
+  color: #e5245e;
+}
+
+.orcamento-laranja {
+  color: #e95e10;
+}
+
+.texto-secundario {
+  border-top: 1px solid #d9d9d9;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.coracao {
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
 }
